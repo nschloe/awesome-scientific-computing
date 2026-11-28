@@ -76,6 +76,9 @@ them.
 - [scikit-fem](https://github.com/kinnala/scikit-fem) - Simple finite element assemblers.
   (Python, BSD/GPL, GitHub)
 
+- [Abaqus Agent](https://tomsabay.github.io/abaqus_agent/) - AI-driven Abaqus FEA automation workbench with arbitrary `.step` CAD auto-simulation, deterministic QA gates, multi-round non-convergence self-healer, interactive 3D stress viewer, and MCP server.
+  (Python, AGPL 3, [GitHub](https://github.com/Tomsabay/abaqus_agent))
+
 ## Meshing
 
 ### Triangular and tetrahedral meshing
