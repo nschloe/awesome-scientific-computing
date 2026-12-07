@@ -220,6 +220,8 @@ them.
   (Python, MIT, GitHub)
 - [HPDDM](https://github.com/hpddm/hpddm) - High-performance unified framework for domain decomposition methods.
   (C++, LGPL 3, GitHub)
+- [OS Optics](https://github.com/JunLin615/os-optics) - Optical design and 3D physical simulation engine for imaging lenses and free-space quantum optics.
+  (Python, MIT, GitHub)
 
 ## Community
 
