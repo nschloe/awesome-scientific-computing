@@ -50,6 +50,7 @@ them.
 - [NumPy](https://numpy.org/) - Fundamental package needed for scientific computing with Python.
   (Python, BSD, [GitHub](https://github.com/numpy/numpy))
 - [DifferentialEquations.jl](https://docs.sciml.ai/DiffEqDocs/stable/) - Toolbox for solving different types of differential equations numerically. (Julia, MIT, [GitHub](https://github.com/SciML/DifferentialEquations.jl))
+- [VSL](https://github.com/vlang-science/vsl) - Scientific library for V with BLAS and LAPACK, FFT, sparse solvers, and statistics. (V, MIT, GitHub)
 
 ## Finite Elements
 
