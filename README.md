@@ -46,6 +46,8 @@ them.
 - [DUNE Numerics](https://www.dune-project.org) - Toolbox for solving PDEs with grid-based methods.
   (C++, GPL 2, [GitLab](https://gitlab.dune-project.org/core/))
 - [SciPy](https://scipy.org) - Python modules for statistics, optimization, integration, linear algebra, etc.
+- [RoundProof](https://github.com/nazeeh111/RoundProof) - Checkable floating-point rounding and interval certificate toolkit with an interactive web explorer.
+  (Python, MIT, [GitHub](https://github.com/nazeeh111/RoundProof))
   (Python, mostly BSD, [GitHub](https://github.com/scipy/scipy/))
 - [NumPy](https://numpy.org/) - Fundamental package needed for scientific computing with Python.
   (Python, BSD, [GitHub](https://github.com/numpy/numpy))
