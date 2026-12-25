@@ -220,6 +220,8 @@ them.
   (Python, MIT, GitHub)
 - [HPDDM](https://github.com/hpddm/hpddm) - High-performance unified framework for domain decomposition methods.
   (C++, LGPL 3, GitHub)
+- [NumDrift](https://github.com/yashh1323/NumDrift) - Compare NumPy and scientific Python results across two environments, pinpoint diverging function calls via return swapping, and export standalone verified reproducers.
+  (Python, MIT, GitHub)
 
 ## Community
 
