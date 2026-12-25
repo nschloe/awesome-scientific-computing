@@ -50,6 +50,8 @@ them.
 - [NumPy](https://numpy.org/) - Fundamental package needed for scientific computing with Python.
   (Python, BSD, [GitHub](https://github.com/numpy/numpy))
 - [DifferentialEquations.jl](https://docs.sciml.ai/DiffEqDocs/stable/) - Toolbox for solving different types of differential equations numerically. (Julia, MIT, [GitHub](https://github.com/SciML/DifferentialEquations.jl))
+- [Konjugate](https://www.konjugate.com) - Build and simulate dynamical systems as graphs, with equations written in LaTeX and solved by a native C++ engine; import and export FMUs, C++ and Python.
+  (C++/JavaScript, MPL 2, [GitHub](https://github.com/zenineasa/Konjugate))
 
 ## Finite Elements
 
