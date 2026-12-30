@@ -50,6 +50,8 @@ them.
 - [NumPy](https://numpy.org/) - Fundamental package needed for scientific computing with Python.
   (Python, BSD, [GitHub](https://github.com/numpy/numpy))
 - [DifferentialEquations.jl](https://docs.sciml.ai/DiffEqDocs/stable/) - Toolbox for solving different types of differential equations numerically. (Julia, MIT, [GitHub](https://github.com/SciML/DifferentialEquations.jl))
+- [PhysResearch](https://github.com/MS-AGI/PhysResearch) - Framework for theoretical and computational physics: symbolic tensor/LaTeX equations, classical solvers (FEM, FVM, spectral), reference domain toolkits, UQ, and backend-agnostic neural PDE solvers, both forward and inverse/discovery. (Python, AGPL 3, GitHub)
+
 
 ## Finite Elements
 
